@@ -54,7 +54,7 @@ jobs:
               throw new Error("Live configuration is not release-ready: " + JSON.stringify(config));
             }
             const policyPages = [
-              ["/", "Prototype testing notice"],
+              ["/", "still undergoing real-device testing"],
               ["/receive.html", "Native Android VPN routing"],
               ["/privacy.html", "Privacy notice"],
               ["/terms.html", "Terms and acceptable use"],

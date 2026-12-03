@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: Verify live health, durable storage, and public policy pages
         env:
-          DREAM_WIFI_PRODUCTION_URL: https://dream-wifi-live.onrender.com
+          DREAM_WIFI_PRODUCTION_URL: https://dream-wifi-live-cxah.onrender.com
         run: |
           set -euo pipefail
           node <<'NODE'
